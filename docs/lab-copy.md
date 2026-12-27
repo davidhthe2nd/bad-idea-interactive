@@ -47,6 +47,20 @@ A score-chasing arena runner about tight movement and one-more-run pressure.
 
 ## In development
 
+### Quote Snake
+
+Snake meets a word puzzle. Your snake is an old typewriter: collect letters and spell out famous quotes.
+
+**The question:** Snake rewards reflexes, and a good quote rewards slowing down. Can one game do both without spoiling either?
+
+**Findings so far:** Pace had to become a choice. Easy gives you more hearts, a slower snake and little ink; Hard is for people who came for the action. Tester feedback changed the start of every round: the snake now waits for your first move, so nobody loses a heart before reading the board. The quotes turned out to be a project of their own. There are now more than 800 across English, Spanish and Galician, and checking them meant cutting around fifty from the English pool, mostly misattributed, unverifiable or duplicated.
+
+`In testing · since 2026` — **Godot · GDScript · Android**
+
+Not public yet
+
+---
+
 ### Mandarin Daily
 
 A flashcard app for Mandarin learners — HSK vocabulary, example sentences, spaced repetition, short daily sessions.
@@ -76,6 +90,22 @@ Not public yet
 ---
 
 ## Experiments
+
+### Return to Merlo
+
+A young woman looks into her family's past in a Galician village where the dead still have things to say.
+
+**The question:** Can a week-long jam carry a story about family, memory and witchcraft, written in Galician first, and still come out as a finished game?
+
+**Findings:** Yes, because the limits did the scoping. A one-bit tileset, a Game Boy palette and rooms ten tiles wide settled most of the art decisions early, which left the week for the village, the dialogue and one central idea: the more you investigate, the more darkness you carry, and the darkness changes who and what you can see. Keeping every line of dialogue in one table from the start paid off after the deadline, when Spanish, English and French went in alongside the Galician.
+
+`Jam entry · 2026` — **Unity · C# · Browser**
+
+[Play on itch.io →](https://davidhthe1st.itch.io/return-to-merlo-dx)
+
+[Watch the trailer →](https://www.youtube.com/watch?v=OY9rSHCly9c)
+
+---
 
 ### [Name pending] — bullet-hell prototype
 

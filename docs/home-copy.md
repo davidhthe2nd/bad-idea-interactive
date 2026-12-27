@@ -49,9 +49,31 @@ What I do
 
 ## Featured — `home.featured.*`
 
-Two entries only. Uses the shared card component (same schema and visual treatment as `/lab`).
+Four entries, newest first. Uses the shared card component (same schema and visual treatment as `/lab`).
 
-### Card 1 — `home.featured.mayor.*`
+### Card 1 — `home.featured.merlo.*`
+
+**title**
+Return to Merlo
+
+**status**
+Jam entry · 2026
+
+**body**
+A Galician village mystery in Game Boy green. Built in a week for a Galician-language game jam, playable in the browser.
+
+### Card 2 — `home.featured.quotesnake.*`
+
+**title**
+Quote Snake
+
+**status**
+In testing · 2026
+
+**body**
+Snake, but the snake is a typewriter and the food is a famous quote. In testing on Android.
+
+### Card 3 — `home.featured.mayor.*`
 
 **title**
 Mayor Saves Christmas
@@ -62,7 +84,7 @@ Shipped · 2025
 **body**
 An arcade platformer set in Vigo. Built loop-first, released to a real-world deadline, updating this year.
 
-### Card 2 — `home.featured.mandarin.*`
+### Card 4 — `home.featured.mandarin.*`
 
 **title**
 Mandarin Daily

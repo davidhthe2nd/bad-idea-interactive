@@ -26,7 +26,7 @@ Voice is first person singular throughout, including studio pages. See `/CLAUDE.
 
 **Job:** Route, fast. Roughly one and a half screens. Both CTAs carry equal visual weight — no hierarchy between studio and consulting.
 
-**Sections:** Hero (thesis + two CTAs) → Two halves (studio / consulting cards) → Featured (2 entries, shared card component) → Who's behind it (David, Pepper) → How I work → Notes (latest 3) → Contact strip.
+**Sections:** Hero (thesis + two CTAs) → Two halves (studio / consulting cards) → Featured (4 entries, shared card component) → Who's behind it (David, Pepper) → How I work → Notes (latest 3) → Contact strip.
 
 **Copy:** `/docs/home-copy.md`
 
