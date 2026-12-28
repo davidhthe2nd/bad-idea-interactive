@@ -8,11 +8,11 @@
   "nav.consulting": "Consulting",
   "nav.web": "Web",
   "nav.notes": "Notes",
-  "home.meta.title": "Bad Idea Interactive — Games, tools, and studio consulting",
-  "home.meta.description": "A small studio releasing its own games and tools, and a consulting practice for studios that have outgrown their own processes. Localization, production, and AI automation.",
+  "home.meta.title": "Bad Idea Interactive: Games, tools, and studio consulting",
+  "home.meta.description": "We build our own games and tools, and we can help you do it via our consulting practice for localization, copywriting, production, and AI-powered automation.",
 
-  "home.hero.headline": "I build things properly, and help studios do it at scale.",
-  "home.hero.lead": "Bad Idea Interactive is two things: a small studio releasing its own games and tools, and a consulting practice for studios that have outgrown their own processes. Same method, different size of problem.",
+  "home.hero.headline": "I build and publish things, and I can help you do it, too.",
+  "home.hero.lead": "Bad Idea Interactive is two things: a small studio building its own games and tools, and a consulting service that can help you reach an international market and automate the boring stuff.",
   "home.hero.cta_primary": "See the work",
   "home.hero.cta_secondary": "Work with me",
 
@@ -20,7 +20,7 @@
   "home.halves.studio.body": "Games and apps built to a real scope, on a real deadline, with the results written down. Some of it ships, some of it gets shelved — all of it is public.",
   "home.halves.studio.cta": "Into the lab",
   "home.halves.consulting.title": "Consulting",
-  "home.halves.consulting.body": "Localization, production, and automation for indie and mid-size studios past the prototype stage. Fifteen years of shipping across 15 languages and 100+ contributors, applied to your pipeline.",
+  "home.halves.consulting.body": "Localization, production, and AI-powered automation for indie and mid-size studios past the prototype stage. Fifteen years of shipping across 15 languages and 100+ contributors, applied to your pipeline.",
   "home.halves.consulting.cta": "What I do",
 
   "home.featured.section_title": "Recent work",
